@@ -1,0 +1,6 @@
+/target/
+/payload/
+/*.exe
+*.pdb
+*.tmp
+framebeam.toml
